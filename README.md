@@ -6,7 +6,7 @@
 
 # Hey, I’m **Sindhuja Marubothula** ✦
 
-### `CSE student` · `aspiring AI engineer` · `creative builder`
+### `CSE student` · `aspiring AI engineer` · `creative builder`.
 
 <p>
   <a href="https://github.com/saisindhuja-code"><img src="https://img.shields.io/badge/GitHub-171526?style=for-the-badge&logo=github&logoColor=d8c7ff" alt="GitHub" /></a>
@@ -73,7 +73,7 @@ A creative coding project that transforms personalized ideas into beautiful flor
 
 **Stack:** `Python` `Turtle` `HTML` `CSS` `JavaScript` `OpenCV` `MediaPipe`
 
-<a href="https://project-bloom-delta.vercel.app/" target="_blank" rel="noopener noreferrer">
+<a href="https://bloom-ok8t.onrender.com/" target="_blank" rel="noopener noreferrer">
   Explore Bloom ↗
 </a>
 
@@ -81,13 +81,7 @@ A creative coding project that transforms personalized ideas into beautiful flor
 
 A Windows AI companion with a witty, anime-inspired personality. Built to make AI interactions more engaging through a custom desktop interface.
 
-**Stack:** `Python` `Groq API` `Qwen` `Windows`
-
-
-
-
-
-
+**Stack:** `Python` `Groq API` `Qwen` 'ollama'
 
 ---
 
@@ -103,7 +97,7 @@ A Windows AI companion with a witty, anime-inspired personality. Built to make A
 
 ### Web development
 
-`HTML` · `CSS` · `JavaScript`
+`HTML` · `CSS` · `JavaScript` 
 
 ### AI, machine learning, and computer vision
 
@@ -128,16 +122,6 @@ A Windows AI companion with a witty, anime-inspired personality. Built to make A
     />
   </a>
 </p>
-
-<p align="center">
-  <sub>
-    <strong>Masterpiece</strong> · LNGSHOT ·
-    <a href="https://open.spotify.com/track/3h0ghWPVT1SzCgZnHPqp8b">
-      listen on Spotify ↗
-    </a>
-  </sub>
-</p>
-
 ---
 
 ### `let’s build something meaningful.`
