@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 24" role="presentation">
+  <defs><linearGradient id="l" gradientUnits="userSpaceOnUse" x1="0" x2="1200"><stop offset="0" stop-color="#8f6be8" stop-opacity="0"/><stop offset=".5" stop-color="#b48cf2"/><stop offset="1" stop-color="#e58fc4" stop-opacity="0"/></linearGradient></defs>
+  <style>.s { animation: drift 7s ease-in-out infinite alternate } @keyframes drift { from { transform: translateX(-380px) } to { transform: translateX(380px) } } @media (prefers-reduced-motion: reduce) { .s { animation: none } }</style>
+  <path d="M0 12H1200" stroke="url(#l)" stroke-width="2"/>
+  <path class="s" d="M600 2Q602 10 610 12Q602 14 600 22Q598 14 590 12Q598 10 600 2Z" fill="#e58fc4"/>
+</svg>
