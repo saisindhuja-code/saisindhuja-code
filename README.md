@@ -118,12 +118,6 @@ Some of my pull requests that were merged:
   <tr><td><strong>Learning</strong></td><td>C++ · Machine learning</td></tr>
 </table>
 
-## 05 / Along the clock
-
-<p align="center">
-  <a href="https://open.spotify.com/track/3h0ghWPVT1SzCgZnHPqp8b"><img src="./assets/track.png" width="100%" alt="On repeat: Masterpiece by LNGSHOT. Open in Spotify." /></a>
-</p>
-
 <img src="./assets/divider.svg" width="100%" alt="" />
 
 <p align="center">
