@@ -8,9 +8,9 @@
 </p>
 
 <p align="center">
-  <a href="https://sindhu-s-portfolio-nine.vercel.app/"><img src="./assets/neon/button-portfolio.svg" width="98" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/marubothula-sai-sindhuja-8b9b0142b"><img src="./assets/neon/button-linkedin.svg" width="98" alt="LinkedIn" /></a>
-  <a href="mailto:saisindhuja.marubothula@gmail.com"><img src="./assets/neon/button-email.svg" width="98" alt="Email" /></a>
+  <a href="https://sindhu-s-portfolio-nine.vercel.app/"><img src="./assets/neon/button-portfolio.svg" width="88" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/marubothula-sai-sindhuja-8b9b0142b"><img src="./assets/neon/button-linkedin.svg" width="88" alt="LinkedIn" /></a>
+  <a href="mailto:saisindhuja.marubothula@gmail.com"><img src="./assets/neon/button-email.svg" width="88" alt="Email" /></a>
 </p>
 
 <h3 align="center"><picture><source media="(max-width: 600px)" srcset="./assets/neon/section-about-phone.svg" /><img src="./assets/neon/section-about.svg" width="804" alt="About me" /></picture></h3>
