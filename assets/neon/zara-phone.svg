@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 104" role="img" aria-label="Now building Zara, a voice companion for Windows. Work in progress.">
+<defs>
+<filter id="halo" x="-30%" y="-90%" width="160%" height="280%"><feGaussianBlur stdDeviation="16"/></filter>
+<filter id="near" x="-10%" y="-50%" width="120%" height="200%"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<filter id="soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<style>
+text { font-family: Consolas,'SF Mono',Menlo,'DejaVu Sans Mono','Liberation Mono',monospace; white-space: pre; font-variant-numeric: tabular-nums slashed-zero }
+.breathe { opacity: .8; animation: breathe 5s ease-in-out infinite }
+@keyframes breathe { 50% { opacity: .45 } }
+.in { animation: in .8s ease-out both }
+@keyframes in { from { opacity: 0 } }
+.v { transform-box: fill-box; transform-origin: center; animation: talk 1.3s ease-in-out infinite alternate }
+@keyframes talk { from { transform: scaleY(.35) } }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+</style>
+<rect x=".75" y=".75" width="358.5" height="102.5" rx="12" fill="#0b0913" stroke="#3a2c5c" stroke-width="1.5"/><text x="16" y="35" font-size="16" fill="#ff5fa8" text-anchor="start" font-weight="700">Work in progress</text><text x="16" y="64" font-size="14" fill="#f3ecff" text-anchor="start">Zara, a voice companion for Windows.</text><text x="16" y="86" font-size="14" fill="#f3ecff" text-anchor="start">Not on GitHub yet.</text><rect class="v" style="animation-delay:-0.00s" x="258" y="24.7" width="5" height="8.7" rx="2.5" fill="#a985ff"/><rect class="v" style="animation-delay:-0.52s" x="267" y="20.9" width="5" height="16.1" rx="2.5" fill="#ff5fa8"/><rect class="v" style="animation-delay:-1.04s" x="276" y="16.6" width="5" height="24.8" rx="2.5" fill="#ff5fa8"/><rect class="v" style="animation-delay:-0.13s" x="285" y="22.2" width="5" height="13.6" rx="2.5" fill="#a985ff"/><rect class="v" style="animation-delay:-0.65s" x="294" y="14.1" width="5" height="29.8" rx="2.5" fill="#ff5fa8"/><rect class="v" style="animation-delay:-1.17s" x="303" y="19.7" width="5" height="18.6" rx="2.5" fill="#ff5fa8"/><rect class="v" style="animation-delay:-0.26s" x="312" y="12.3" width="5" height="33.5" rx="2.5" fill="#a985ff"/><rect class="v" style="animation-delay:-0.78s" x="321" y="17.8" width="5" height="22.3" rx="2.5" fill="#ff5fa8"/><rect class="v" style="animation-delay:-1.30s" x="330" y="22.8" width="5" height="12.4" rx="2.5" fill="#ff5fa8"/><rect class="v" style="animation-delay:-0.39s" x="339" y="14.7" width="5" height="28.5" rx="2.5" fill="#a985ff"/>
+</svg>

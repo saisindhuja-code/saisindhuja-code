@@ -1,130 +1,88 @@
 <p align="center">
-  <img src="./assets/banner.jpg" width="100%" alt="Building things. Breaking things. Understanding how they work." />
-</p>
-
-<h1 align="center">Marubothula Sai Sindhuja</h1>
-
-<p align="center">
-  <strong>AI · Software · Creative code</strong><br />
-  CSE student, KMIT × IIT Madras · Hyderabad, India
-</p>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/marubothula-sai-sindhuja-8b9b0142b"><img src="https://img.shields.io/badge/LinkedIn-Connect-8f6be8?style=for-the-badge&labelColor=171526" alt="LinkedIn" /></a>
-  <a href="mailto:saisindhuja.marubothula@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hello-e58fc4?style=for-the-badge&logo=gmail&logoColor=f3b4dc&labelColor=171526" alt="Email" /></a>
-  <a href="https://github.com/saisindhuja-code?tab=repositories"><img src="https://img.shields.io/badge/Repositories-Explore-8f6be8?style=for-the-badge&logo=github&logoColor=d8c7ff&labelColor=171526" alt="Repositories" /></a>
+  <picture><source media="(max-width: 600px)" srcset="./assets/neon/header-phone.svg" /><img src="./assets/neon/header.svg" width="804" alt="Sindhu. Building things. Breaking things. Understanding how they work." /></picture>
 </p>
 
 <p align="center">
   <strong>I turn ideas into software people can actually use.</strong><br />
-  So far that means flowers grown from words, an anime prince who lives on my desktop,<br />
-  and an assistant that remembers why a restaurant ran out of chicken.
+  So far that means flowers grown from words, an anime prince who lives on my desktop, and an assistant that remembers why a restaurant ran out of chicken.
 </p>
 
 <p align="center">
-  <img src="./assets/terminal.svg" width="100%" alt="Terminal: CSE student at KMIT and IIT Madras. Projects: bloom, aster, invenza.ai, local-ai." />
+  <a href="https://sindhu-s-portfolio-nine.vercel.app/"><img src="./assets/neon/button-portfolio.svg" width="98" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/marubothula-sai-sindhuja-8b9b0142b"><img src="./assets/neon/button-linkedin.svg" width="98" alt="LinkedIn" /></a>
+  <a href="mailto:saisindhuja.marubothula@gmail.com"><img src="./assets/neon/button-email.svg" width="98" alt="Email" /></a>
+</p>
+
+<h3 align="center"><picture><source media="(max-width: 600px)" srcset="./assets/neon/section-about-phone.svg" /><img src="./assets/neon/section-about.svg" width="804" alt="About me" /></picture></h3>
+
+<p align="center">
+  <picture><source media="(max-width: 600px)" srcset="./assets/neon/terminal-phone.svg" /><img src="./assets/neon/terminal.svg" width="804" alt="CSE student at KMIT and IIT Madras, based in Hyderabad. Built Bloom, Aster, Invenza.ai and Local AI. Building Zara, a voice companion for Windows. Learning C++ and machine learning. Open to internships, open source and collaborations." /></picture>
+</p>
+
+<p align="center">
+  <img src="./assets/neon/divider-beam.svg" width="804" alt="" />
+</p>
+
+<h3 align="center"><picture><source media="(max-width: 600px)" srcset="./assets/neon/section-projects-phone.svg" /><img src="./assets/neon/section-projects.svg" width="804" alt="Projects" /></picture></h3>
+
+<p align="center">
+  <a href="https://github.com/saisindhuja-code/PROJECT-BLOOM"><img src="./assets/neon/card-bloom.svg" width="400" alt="Bloom: type a word, grow a flower" /></a>
+  <a href="https://github.com/saisindhuja-code/invenza.ai"><img src="./assets/neon/card-invenza.svg" width="400" alt="Invenza.ai: tells a restaurant what to buy" /></a>
+  <a href="https://github.com/saisindhuja-code/Aster"><img src="./assets/neon/card-aster.svg" width="400" alt="Aster: an anime prince on your desktop" /></a>
+  <a href="https://github.com/saisindhuja-code/Local-AI"><img src="./assets/neon/card-local-ai.svg" width="400" alt="Local AI: chat with AI on your own PC" /></a>
+  <picture><source media="(max-width: 600px)" srcset="./assets/neon/zara-phone.svg" /><img src="./assets/neon/zara.svg" width="804" alt="Now building Zara, a voice companion for Windows. Work in progress, not on GitHub yet." /></picture>
+</p>
+
+<p align="center">
+  <a href="https://project-bloom-dxxb.onrender.com/"><strong>Try&nbsp;Bloom&nbsp;live</strong></a> · <a href="https://sindhu-s-portfolio-nine.vercel.app/projects">Read&nbsp;the&nbsp;case&nbsp;studies</a> · <a href="https://github.com/saisindhuja-code?tab=repositories">All&nbsp;repositories</a>
+</p>
+
+<p align="center">
+  <img src="./assets/neon/divider-wave.svg" width="804" alt="" />
+</p>
+
+<h3 align="center"><picture><source media="(max-width: 600px)" srcset="./assets/neon/section-open-source-phone.svg" /><img src="./assets/neon/section-open-source.svg" width="804" alt="Open source" /></picture></h3>
+
+<p align="center">
+  Some of my pull requests that were merged:
 </p>
 
 <table align="center">
-  <tr>
-    <td align="center" valign="top" width="25%"><h3>4</h3><sub><strong>Projects built</strong><br />Web, desktop and AI</sub></td>
-    <td align="center" valign="top" width="25%"><h3>5</h3><sub><strong>Merged PRs</strong><br />In other people's repos</sub></td>
-    <td align="center" valign="top" width="25%"><h3>2</h3><sub><strong>Degrees at once</strong><br />KMIT × IIT Madras</sub></td>
-    <td align="center" valign="top" width="25%"><h3>2030</h3><sub><strong>Graduating</strong><br />Open to internships</sub></td>
-  </tr>
+  <tr><th align="left">Project</th><th align="left">What I changed</th></tr>
+  <tr><td><a href="https://github.com/r0adkll/DeckBox/pull/554">DeckBox</a></td><td>Fixed a crash when opening Browse in the desktop app</td></tr>
+  <tr><td><a href="https://github.com/esploro-group/regllm/pull/271">regllm</a></td><td>Fixed the export README listing split files that were never written</td></tr>
+  <tr><td><a href="https://github.com/esploro-group/bondfoundry/pull/253">bondfoundry</a></td><td>Added tests for the 30/360 and 30E/360 month-end rules</td></tr>
+  <tr><td><a href="https://github.com/repowise-dev/repowise/pull/8598">repowise</a></td><td>Corrected the prompt templates section of the architecture docs</td></tr>
+  <tr><td><a href="https://github.com/TigreGotico/phoonnx/pull/1598">phoonnx</a></td><td>Linked three training pages to the checkpoint warning</td></tr>
+  <tr><td><a href="https://github.com/prat33k-messi/emillia-discord-bot/pull/2">emillia-discord-bot</a></td><td>Fixed bugs in a Discord bot</td></tr>
 </table>
-
-<img src="./assets/divider.svg" width="100%" alt="" />
-
-## 01 / Selected work
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://project-bloom-dxxb.onrender.com/"><img src="./assets/bloom.jpg" width="100%" alt="Bloom's Flower Studio growing a moon out of the word bloom" /></a>
-      <h3>✿ Bloom</h3>
-      <p><strong>Generative flower art studio</strong></p>
-      <p>Type a word and it grows into a flower. Photograph it, keep it in a journal, or open a live room with a friend. It started as a Python Turtle sketch.</p>
-      <p><code>React</code> <code>TypeScript</code> <code>FastAPI</code> <code>Postgres</code> <code>WebRTC</code> <code>MediaPipe</code></p>
-      <p><a href="https://project-bloom-dxxb.onrender.com/"><strong>Try it live</strong></a> · <a href="https://github.com/saisindhuja-code/PROJECT-BLOOM">Code</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/saisindhuja-code/invenza.ai"><img src="./assets/invenza.jpg" width="100%" alt="Invenza.ai order planner suggesting how much chicken to buy" /></a>
-      <h3>◈ Invenza.ai</h3>
-      <p><strong>AI ordering assistant for small restaurants</strong></p>
-      <p>The kitchen reports run-outs, late deliveries and waste in English or Hinglish. Invenza remembers them and suggests what to buy, from whom, and why.</p>
-      <p><code>Python</code> <code>FastAPI</code> <code>Hindsight memory</code> <code>Qwen on Groq</code></p>
-      <p><a href="https://github.com/saisindhuja-code/invenza.ai"><strong>View code</strong></a></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/saisindhuja-code/Aster"><img src="./assets/aster.jpg" width="100%" alt="Aster's desktop app with the anime prince floating over the chat" /></a>
-      <h3>✦ Aster</h3>
-      <p><strong>Desktop AI companion</strong></p>
-      <p>An anime prince who floats on your Windows desktop and helps with chat, tasks, studying, focus sessions and reminders. Runs offline.</p>
-      <p><code>Python</code> <code>PySide6</code> <code>Ollama</code> <code>Qwen</code> <code>SQLite</code></p>
-      <p><a href="https://github.com/saisindhuja-code/Aster"><strong>View code</strong></a></p>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/saisindhuja-code/Local-AI"><img src="./assets/local-ai.jpg" width="100%" alt="Local AI in dark mode answering a Python question" /></a>
-      <h3>⌂ Local AI</h3>
-      <p><strong>Private desktop chat app</strong></p>
-      <p>Chat with open models on your own PC. No accounts or API keys, and your chats stay on your computer. Switch models without leaving the app.</p>
-      <p><code>Python</code> <code>CustomTkinter</code> <code>Ollama</code> <code>SQLite</code></p>
-      <p><a href="https://github.com/saisindhuja-code/Local-AI"><strong>View code</strong></a></p>
-    </td>
-  </tr>
-</table>
-
-## 02 / Open source
-
-Some of my pull requests that were merged:
-
-| Project | What I changed |
-|---|---|
-| [bondfoundry](https://github.com/esploro-group/bondfoundry/pull/253) | Added tests for the 30/360 and 30E/360 month-end rules |
-| [regllm](https://github.com/esploro-group/regllm/pull/271) | Fixed the export README listing split files that were never written |
-| [repowise](https://github.com/repowise-dev/repowise/pull/8598) | Corrected the prompt templates section of the architecture docs |
-| [phoonnx](https://github.com/TigreGotico/phoonnx/pull/1598) | Linked three training pages to the checkpoint warning |
-
-<img src="./assets/divider.svg" width="100%" alt="" />
-
-## 03 / Current signal
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>Working on</h3>
-      <p>Making Aster better, and building <strong>Zara</strong>, a voice companion for Windows that isn't on GitHub yet.</p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>Open to</h3>
-      <p>AI/ML and software internships, open-source work, and collaborations on interesting projects.</p>
-    </td>
-  </tr>
-</table>
-
-## 04 / Working set
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,ts,js,react,fastapi,postgres,sqlite,opencv,c,cpp,html,css,git,github,vscode&perline=15&theme=dark" alt="Python, TypeScript, JavaScript, React, FastAPI, Postgres, SQLite, OpenCV, C, C++, HTML, CSS, Git, GitHub and VS Code" />
+  <img src="./assets/neon/divider-beam.svg" width="804" alt="" />
 </p>
 
-<table>
-  <tr><td width="25%"><strong>AI</strong></td><td>Ollama · Qwen · Groq · Hindsight agent memory · MediaPipe · OpenCV</td></tr>
-  <tr><td><strong>Web</strong></td><td>React · TypeScript · FastAPI · Postgres · WebRTC</td></tr>
-  <tr><td><strong>Desktop</strong></td><td>PySide6 · CustomTkinter · SQLite</td></tr>
-  <tr><td><strong>Learning</strong></td><td>C++ · Machine learning</td></tr>
-</table>
-
-<img src="./assets/divider.svg" width="100%" alt="" />
+<h3 align="center"><picture><source media="(max-width: 600px)" srcset="./assets/neon/section-skills-phone.svg" /><img src="./assets/neon/section-skills.svg" width="804" alt="Skills" /></picture></h3>
 
 <p align="center">
-  <strong>Let's build something meaningful.</strong><br />
-  <a href="mailto:saisindhuja.marubothula@gmail.com">Email</a> · <a href="https://www.linkedin.com/in/marubothula-sai-sindhuja-8b9b0142b">LinkedIn</a> · <a href="https://github.com/saisindhuja-code?tab=repositories">Repositories</a>
+  <img src="./assets/neon/skill-radar.svg" width="400" alt="FastAPI 80%, Python 70%, NumPy and Pandas 70%, HTML, CSS and JavaScript 70%, C 60%, TypeScript 60%" />
+  <img src="./assets/neon/skill-bars.svg" width="400" alt="Git and GitHub 75%, React 40%, Machine learning 40%, MediaPipe 35%, SQL and SQLite 35%, OpenCV 30%, C++ learning" />
+  <picture><source media="(max-width: 600px)" srcset="./assets/neon/languages-phone.svg" /><img src="./assets/neon/languages.svg" width="804" alt="Languages in my four projects: Python 51%, TypeScript 33%, CSS 8%, JavaScript 7%, HTML 2%" /></picture>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=saisindhuja-code&color=8f6be8&style=flat-square&label=profile+views" alt="Profile views" />
+  <img src="./assets/neon/divider-wave.svg" width="804" alt="" />
+</p>
+
+<h3 align="center"><picture><source media="(max-width: 600px)" srcset="./assets/neon/section-activity-phone.svg" /><img src="./assets/neon/section-activity.svg" width="804" alt="Activity" /></picture></h3>
+
+<p align="center">
+  <picture><source media="(max-width: 600px)" srcset="./assets/neon/contributions-phone.svg" /><img src="./assets/neon/contributions.svg" width="804" alt="My recent GitHub contributions as a grid of pink boxes" /></picture>
+</p>
+
+<p align="center">
+  <img src="./assets/neon/pulse.svg" width="804" alt="" />
+</p>
+
+<p align="center">
+  <strong>Let's build something meaningful.</strong>
 </p>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 804 84" role="img" aria-label="Skills">
+<defs>
+<filter id="halo" x="-30%" y="-90%" width="160%" height="280%"><feGaussianBlur stdDeviation="16"/></filter>
+<filter id="near" x="-10%" y="-50%" width="120%" height="200%"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<filter id="soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<style>
+text { font-family: Consolas,'SF Mono',Menlo,'DejaVu Sans Mono','Liberation Mono',monospace; white-space: pre; font-variant-numeric: tabular-nums slashed-zero }
+.breathe { opacity: .8; animation: breathe 5s ease-in-out infinite }
+@keyframes breathe { 50% { opacity: .45 } }
+.in { animation: in .8s ease-out both }
+@keyframes in { from { opacity: 0 } }
+
+@media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+</style>
+<rect x=".75" y=".75" width="802.5" height="82.5" rx="12" fill="#0b0913" stroke="#3a2c5c" stroke-width="1.5"/><text x="402.0" y="28" font-size="14" fill="#b3a8d3" text-anchor="middle">$ cat skills.txt</text><g transform="translate(351.4 42) scale(0.240)" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#ff5fa8" stroke-width="15" filter="url(#near)"><path transform="translate(0)" d="M57 23C55 9 45 2 32 2C17 2 7 11 7 25C7 41 20 45 33 49C47 53 59 59 59 75C59 90 47 98 32 98C18 98 7 91 5 77"/><path transform="translate(91)" d="M4 2V98M55 2L4 58M23 40L57 98"/><path transform="translate(177)" d="M4 2V98"/><path transform="translate(212)" d="M4 2V98H45"/><path transform="translate(285)" d="M4 2V98H45"/><path transform="translate(358)" d="M57 23C55 9 45 2 32 2C17 2 7 11 7 25C7 41 20 45 33 49C47 53 59 59 59 75C59 90 47 98 32 98C18 98 7 91 5 77"/></g><g transform="translate(351.4 42) scale(0.240)" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#fff3f9" stroke-width="7"><path transform="translate(0)" d="M57 23C55 9 45 2 32 2C17 2 7 11 7 25C7 41 20 45 33 49C47 53 59 59 59 75C59 90 47 98 32 98C18 98 7 91 5 77"/><path transform="translate(91)" d="M4 2V98M55 2L4 58M23 40L57 98"/><path transform="translate(177)" d="M4 2V98"/><path transform="translate(212)" d="M4 2V98H45"/><path transform="translate(285)" d="M4 2V98H45"/><path transform="translate(358)" d="M57 23C55 9 45 2 32 2C17 2 7 11 7 25C7 41 20 45 33 49C47 53 59 59 59 75C59 90 47 98 32 98C18 98 7 91 5 77"/></g>
+</svg>

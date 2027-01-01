@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 804 60" role="img" aria-label="">
+<defs>
+<filter id="halo" x="-30%" y="-90%" width="160%" height="280%"><feGaussianBlur stdDeviation="16"/></filter>
+<filter id="near" x="-10%" y="-50%" width="120%" height="200%"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<filter id="soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter><linearGradient id="l" gradientUnits="userSpaceOnUse" x1="0" x2="804"><stop stop-color="#ff5fa8" stop-opacity="0"/><stop offset=".25" stop-color="#ff5fa8"/><stop offset=".75" stop-color="#a985ff"/><stop offset="1" stop-color="#a985ff" stop-opacity="0"/></linearGradient>
+</defs>
+<style>
+text { font-family: Consolas,'SF Mono',Menlo,'DejaVu Sans Mono','Liberation Mono',monospace; white-space: pre; font-variant-numeric: tabular-nums slashed-zero }
+.breathe { opacity: .8; animation: breathe 5s ease-in-out infinite }
+@keyframes breathe { 50% { opacity: .45 } }
+.in { animation: in .8s ease-out both }
+@keyframes in { from { opacity: 0 } }
+.s { animation: spark 5s linear infinite }
+@keyframes spark { from { stroke-dashoffset: 8 } to { stroke-dashoffset: -92 } }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+</style>
+<path d="M0 32H165l10 -6l8 6h10l7 -24l12 42l9 -22l6 4H370l10 -6l8 6h10l7 -24l12 42l9 -22l6 4H575l10 -6l8 6h10l7 -24l12 42l9 -22l6 4H804" fill="none" stroke="url(#l)" stroke-opacity=".6" stroke-width="2" stroke-linejoin="round"/><path class="s" d="M0 32H165l10 -6l8 6h10l7 -24l12 42l9 -22l6 4H370l10 -6l8 6h10l7 -24l12 42l9 -22l6 4H575l10 -6l8 6h10l7 -24l12 42l9 -22l6 4H804" pathLength="100" fill="none" stroke="#ff5fa8" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="8 92" filter="url(#soft)"/>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 380" role="img" aria-label="Main stack. FastAPI 80%, Python 70%, NumPy/Pandas 70%, C 60%, TypeScript 60%, HTML/CSS/JS 70%">
+<defs>
+<filter id="halo" x="-30%" y="-90%" width="160%" height="280%"><feGaussianBlur stdDeviation="16"/></filter>
+<filter id="near" x="-10%" y="-50%" width="120%" height="200%"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<filter id="soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<style>
+text { font-family: Consolas,'SF Mono',Menlo,'DejaVu Sans Mono','Liberation Mono',monospace; white-space: pre; font-variant-numeric: tabular-nums slashed-zero }
+.breathe { opacity: .8; animation: breathe 5s ease-in-out infinite }
+@keyframes breathe { 50% { opacity: .45 } }
+.in { animation: in .8s ease-out both }
+@keyframes in { from { opacity: 0 } }
+
+@media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+</style>
+<rect x=".75" y=".75" width="398.5" height="370.5" rx="12" fill="#0b0913" stroke="#3a2c5c" stroke-width="1.5"/><text x="16" y="36" font-size="16" fill="#ff5fa8" text-anchor="start" font-weight="700">Main stack</text><polygon points="200.0,182.0 222.5,195.0 222.5,221.0 200.0,234.0 177.5,221.0 177.5,195.0" fill="none" stroke="#3a2c5c"/><polygon points="200.0,156.0 245.0,182.0 245.0,234.0 200.0,260.0 155.0,234.0 155.0,182.0" fill="none" stroke="#3a2c5c"/><polygon points="200.0,130.0 267.5,169.0 267.5,247.0 200.0,286.0 132.5,247.0 132.5,169.0" fill="none" stroke="#3a2c5c"/><polygon points="200.0,104.0 290.1,156.0 290.1,260.0 200.0,312.0 109.9,260.0 109.9,156.0" fill="none" stroke="#3a2c5c"/><path d="M200 208L200.0 104.0" stroke="#3a2c5c"/><path d="M200 208L290.1 156.0" stroke="#3a2c5c"/><path d="M200 208L290.1 260.0" stroke="#3a2c5c"/><path d="M200 208L200.0 312.0" stroke="#3a2c5c"/><path d="M200 208L109.9 260.0" stroke="#3a2c5c"/><path d="M200 208L109.9 156.0" stroke="#3a2c5c"/>
+<polygon points="200.0,124.8 263.0,171.6 263.0,244.4 200.0,270.4 146.0,239.2 137.0,171.6" fill="#ff5fa8" fill-opacity=".22" stroke="#ff5fa8" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="200.0" cy="124.8" r="4" fill="#fff3f9"/><circle cx="263.0" cy="171.6" r="4" fill="#fff3f9"/><circle cx="263.0" cy="244.4" r="4" fill="#fff3f9"/><circle cx="200.0" cy="270.4" r="4" fill="#fff3f9"/><circle cx="146.0" cy="239.2" r="4" fill="#fff3f9"/><circle cx="137.0" cy="171.6" r="4" fill="#fff3f9"/><text x="200" y="74" font-size="16" fill="#f3ecff" text-anchor="middle">FastAPI</text><text x="200" y="93" font-size="16" fill="#b3a8d3" text-anchor="middle">80%</text><text x="384" y="116" font-size="16" fill="#f3ecff" text-anchor="end">Python</text><text x="384" y="135" font-size="16" fill="#b3a8d3" text-anchor="end">70%</text><text x="384" y="292" font-size="16" fill="#f3ecff" text-anchor="end">NumPy/Pandas</text><text x="384" y="311" font-size="16" fill="#b3a8d3" text-anchor="end">70%</text><text x="200" y="332" font-size="16" fill="#f3ecff" text-anchor="middle">C</text><text x="200" y="351" font-size="16" fill="#b3a8d3" text-anchor="middle">60%</text><text x="16" y="292" font-size="16" fill="#f3ecff" text-anchor="start">TypeScript</text><text x="16" y="311" font-size="16" fill="#b3a8d3" text-anchor="start">60%</text><text x="16" y="116" font-size="16" fill="#f3ecff" text-anchor="start">HTML/CSS/JS</text><text x="16" y="135" font-size="16" fill="#b3a8d3" text-anchor="start">70%</text>
+</svg>

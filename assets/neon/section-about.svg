@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 804 84" role="img" aria-label="About me">
+<defs>
+<filter id="halo" x="-30%" y="-90%" width="160%" height="280%"><feGaussianBlur stdDeviation="16"/></filter>
+<filter id="near" x="-10%" y="-50%" width="120%" height="200%"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<filter id="soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<style>
+text { font-family: Consolas,'SF Mono',Menlo,'DejaVu Sans Mono','Liberation Mono',monospace; white-space: pre; font-variant-numeric: tabular-nums slashed-zero }
+.breathe { opacity: .8; animation: breathe 5s ease-in-out infinite }
+@keyframes breathe { 50% { opacity: .45 } }
+.in { animation: in .8s ease-out both }
+@keyframes in { from { opacity: 0 } }
+
+@media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+</style>
+<rect x=".75" y=".75" width="802.5" height="82.5" rx="12" fill="#0b0913" stroke="#3a2c5c" stroke-width="1.5"/><text x="402.0" y="28" font-size="14" fill="#b3a8d3" text-anchor="middle">$ whoami</text><g transform="translate(326.0 42) scale(0.240)" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#ff5fa8" stroke-width="15" filter="url(#near)"><path transform="translate(0)" d="M4 98L32 2L60 98M15 64H49"/><path transform="translate(91)" d="M30 48C47 48 57 58 57 73C57 89 46 98 30 98H4V2H29C44 2 52 11 52 25C52 39 44 48 29 48H4"/><path transform="translate(177)" d="M34 2C14 2 4 20 4 50C4 80 14 98 34 98C54 98 64 80 64 50C64 20 54 2 34 2Z"/><path transform="translate(272)" d="M4 2V63C4 86 14 98 31 98S58 86 58 63V2"/><path transform="translate(361)" d="M2 2H56M29 2V98"/><path transform="translate(480)" d="M4 98V2L38 62L72 2V98"/><path transform="translate(583)" d="M48 2H4V98H48M4 50H42"/></g><g transform="translate(326.0 42) scale(0.240)" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#fff3f9" stroke-width="7"><path transform="translate(0)" d="M4 98L32 2L60 98M15 64H49"/><path transform="translate(91)" d="M30 48C47 48 57 58 57 73C57 89 46 98 30 98H4V2H29C44 2 52 11 52 25C52 39 44 48 29 48H4"/><path transform="translate(177)" d="M34 2C14 2 4 20 4 50C4 80 14 98 34 98C54 98 64 80 64 50C64 20 54 2 34 2Z"/><path transform="translate(272)" d="M4 2V63C4 86 14 98 31 98S58 86 58 63V2"/><path transform="translate(361)" d="M2 2H56M29 2V98"/><path transform="translate(480)" d="M4 98V2L38 62L72 2V98"/><path transform="translate(583)" d="M48 2H4V98H48M4 50H42"/></g>
+</svg>
